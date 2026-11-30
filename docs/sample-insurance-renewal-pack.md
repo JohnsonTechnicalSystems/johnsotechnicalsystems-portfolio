@@ -33,7 +33,7 @@ This is the intake summary the answers are written from.
 
 ## 2. Summary for the principals
 
-Of the 30 questions, 6 are answered Yes, 13 Partial and 5 No; 5 are descriptive and 1 does not apply. Ten gaps are listed in section 5. Six are rated High. Four of those (G1, G2, G6 and G9) can be closed before the application is due on 15 January 2027. G1 and G2 need no new spending. G6 and G9 are expected to need little or none, once the backup providers and the bank confirm their prices. The plotter PC (G4) needs a decision on cost, and G3 can only be closed in part until that decision is made. Five weaker answers are not listed as gaps for this renewal; see the note under section 5. Each answer in this pack describes the position in November 2026. Before signing, the answers must be updated to the position on that day: a gap that has been closed, with evidence, becomes Yes, and a gap that is still open stays as it is.
+Of the 30 questions, 6 are answered Yes, 13 Partial and 5 No; 5 are descriptive and 1 does not apply. Eleven gaps are listed in section 5. Six are rated High. Four of those (G1, G2, G6 and G9) can be closed before the application is due on 15 January 2027. G1 and G2 need no new spending. G6 and G9 are expected to need little or none, once the backup providers and the bank confirm their prices. The plotter PC (G4) needs a decision on cost, and G3 can only be closed in part until that decision is made. Five weaker answers are not listed as gaps for this renewal; see the note under section 5. Each answer in this pack describes the position in November 2026. Before signing, the answers must be updated to the position on that day: a gap that has been closed, with evidence, becomes Yes, and a gap that is still open stays as it is.
 
 ## 3. Application answers
 
@@ -129,12 +129,12 @@ Partly. The VPN requires a Microsoft 365 sign-in with MFA. However, the accounti
 
 **7. Is MFA required for all administrator accounts?**
 
-Partly. In Microsoft 365, every administrator account requires MFA. The MSP's technicians use separate, named administrator accounts, and there are two global administrator accounts and one emergency account. The emergency account signs in with either of two FIDO2 security keys. Each principal keeps one offline, sealed with its PIN, so the account can still be used if one principal cannot be reached. The MSP's administrator sign-ins to its remote management and EDR consoles, the firewall and both cloud backup consoles also require MFA, and the payroll provider requires it for every user, its administrators included. The exception is the accounting software: the principal who has not enrolled in MFA is one of its two administrators. See question 8 and gap G2. Local administrator rights on the three CAD workstations are covered in question 15.
+Partly. In Microsoft 365, every administrator account requires MFA. The MSP's technicians use separate, named administrator accounts, and there are two global administrator accounts and one emergency account. The emergency account signs in with either of two FIDO2 security keys. Each principal keeps one offline, sealed with its PIN, so the account can still be used if one principal cannot be reached. The MSP's administrator sign-ins to its remote management and EDR consoles, the firewall and both cloud backup consoles also require MFA, and the payroll provider requires it for every user, its administrators included. The domain registrar account and the bank portal require it too, and the switches and Wi-Fi access points are managed from the firewall's console. There are two exceptions. The first is the accounting software: the principal who has not enrolled in MFA is one of its two administrators. See question 8 and gap G2. The second is on the office network: the administrator accounts on the file server and on the office backup storage device sign in with a password only. Both can be reached only from the office network or through the MSP's remote management tool, and their passwords are unique and kept in the MSP's password manager. See gap G11. Local administrator rights on the three CAD workstations are covered in question 15.
 
 <div class="jts-meta" markdown>
 
 - **Status** Partial
-- **Evidence** Administrator role report, firewall administrator settings and MSP console sign-in settings, 12 November 2026; cloud backup console settings and accounting software user list, 13 November 2026
+- **Evidence** Administrator role report, firewall administrator settings, MSP console sign-in settings, registrar account settings, and administrator account lists for the file server and the office backup storage device, 12 November 2026; cloud backup console settings, accounting software user list and bank portal user roles, 13 November 2026
 - **Confirmed by** MSP report; bookkeeper's screenshots
 - **NIST CSF 2.0** PR.AA-03, PR.AA-05
 
@@ -196,12 +196,12 @@ Partly. The MSP reviews EDR alerts during business hours, Monday to Friday. Outs
 
 **12. Are critical security updates installed within 30 days?**
 
-Partly. Windows and Microsoft 365 updates are installed by the MSP: in October 2026, all 21 supported Windows devices were updated within 30 days, 20 of them within 14 days. The plotter PC gets no Windows security updates; see question 13 and gap G4. Updates to the CAD software are installed by staff when prompted and are not tracked.
+Partly. Windows and Microsoft 365 updates are installed by the MSP: in October 2026, all 21 supported Windows devices were updated within 30 days, 20 of them within 14 days. The MSP installs firewall firmware within 30 days of a critical release; the last update was in October 2026. The office backup storage device installs its updates automatically. The plotter PC gets no Windows security updates; see question 13 and gap G4. Updates to the CAD software are installed by staff when prompted and are not tracked.
 
 <div class="jts-meta" markdown>
 
 - **Status** Partial
-- **Evidence** Patch compliance report, October 2026
+- **Evidence** Patch compliance report, October 2026; firewall firmware log and backup storage device update settings, 12 November 2026
 - **Confirmed by** MSP report
 - **NIST CSF 2.0** ID.RA-01, PR.PS-02
 
@@ -458,16 +458,16 @@ What proves each group of answers, where it came from and when it was captured. 
 | Control | Evidence | Source | Captured | Questions |
 | --- | --- | --- | --- | --- |
 | Business, data and IT support | Company profile; data inventory; payroll provider employee count; HR folder permissions report; accounting software payment settings; MSP service agreement | Principal; office manager; bookkeeper; contract | November 2026 | 1 to 4 |
-| MFA on email and administrator accounts | Conditional access policy export; MFA registration report; administrator role report; firewall administrator settings; MSP console sign-in settings | Microsoft 365 admin center, firewall and MSP consoles, exported by the MSP | 12 November 2026 | 5, 7 |
+| MFA on email and administrator accounts | Conditional access policy export; MFA registration report; administrator role report; firewall administrator settings; MSP console sign-in settings; registrar account settings; administrator account lists for the file server and the office backup storage device | Microsoft 365 admin center, firewall, MSP consoles, registrar, file server and backup storage device, exported by the MSP | 12 November 2026 | 5, 7 |
 | MFA on remote access and cloud applications | VPN configuration; installed software report; payroll and accounting user settings | MSP tools; screenshots from the bookkeeper | 12 and 13 November 2026 | 6, 7, 8 |
 | Email protection | Email security policy export; SPF, DKIM and DMARC records | Microsoft 365 admin center; public DNS | 10 November 2026 | 9 |
 | EDR coverage and alert handling | EDR device list; response policy; MSP service agreement | EDR console; contract | 12 November 2026 | 10, 11 |
-| Updates and supported software | Patch compliance report; operating system inventory | MSP management tool | October and November 2026 | 12, 13 |
+| Updates and supported software | Patch compliance report; operating system inventory; firewall firmware log; backup storage device update settings | MSP management tool; firewall; backup storage device | October and November 2026 | 12, 13 |
 | Encryption and administrator rights | Device compliance report; local administrators report | Device management | 12 November 2026 | 14, 15 |
 | Backups | Backup job history; cloud backup console settings; backup configuration; restore tickets; September 2025 restore test record | Backup consoles; MSP tickets | 13 November 2026 | 7, 16 to 20 |
 | Network | Firewall rule export; external scan report; wireless configuration; network diagram | Firewall; external scanner | 10 November 2026 | 21 to 23 |
 | Training | Training completion report; phishing simulation results | MSP training platform | 13 November 2026 | 24 |
-| Payment controls | Bank portal user roles; notes of the call with the bookkeeper | Bank portal; call notes | 13 November 2026 | 25, 26 |
+| Payment controls | Bank portal user roles; notes of the call with the bookkeeper | Bank portal; call notes | 13 November 2026 | 7, 25, 26 |
 | Incident response plan and vendors | Notes of the call with the principal; MSP service agreement | Call notes; contract | 13 November 2026 | 27 to 29 |
 | Incident history | MSP incident ticket; email to the broker | MSP ticketing system; principal's email | March and April 2025 | 30 |
 
@@ -487,6 +487,7 @@ Controls the application asks about that are not fully in place. Deal with them 
 | G8 | Two staff have not completed the 2026 training | 24 | Low | Complete the training | Office manager | 4 December 2026 |
 | G9 | Call-back check is unwritten, and one person can release any payment alone | 25, 26 | High | Write a half-page payment procedure and train a second person to make the call-back check. Confirm with the bank that the firm's account plan offers dual approval and whether it costs extra. Turn on dual approval in the bank portal above an amount the principals choose, with both principals set up as approvers | Principals; bookkeeper | 18 December 2026 |
 | G10 | No adopted or tested incident response plan | 27, 28 | Medium | Principals adopt the one-page plan below; fill in the contact numbers; tell staff where the plan is and how to report an incident, and have each of them save the incident lead, deputy and MSP numbers on their phone; hold a one-hour walk-through with the MSP | Principals; MSP | 18 December 2026 |
+| G11 | Administrator accounts on the file server and the office backup storage device sign in with a password only | 7 | Medium | Turn on MFA for every administrator sign-in on the office backup storage device (see G6). For the file server, allow administrator sign-in only through the MSP's remote management tool, which requires MFA, and block it from staff computers. Confirm through the broker whether the insurer accepts this for question 7; if it does not, the answer stays Partial with this explanation | MSP | 8 January 2027 |
 
 **Not listed as gaps for this renewal:** question 11 (no alert review outside business hours), question 12 (CAD software updates not tracked), question 15 (local administrator rights on the three CAD workstations), question 23 (no network segmentation) and question 29 (payroll and accounting vendors not reviewed). Each needs budget or a longer project. They were raised with the principals and the MSP for after the renewal, and the answers stay as written until they are fixed.
 
@@ -550,7 +551,7 @@ Answers that changed during review. On real work, these notes go to the MSP or t
 | Question | What changed in review |
 | --- | --- |
 | Q6 | The MSP's first draft answered Yes, because the VPN requires MFA. The installed software report showed a vendor's remote support tool with unattended, password-only access. The answer was changed to Partial and the tool became gap G1. |
-| Q7 | The draft answered Yes from the Microsoft 365 administrator role report alone. The question asks about all administrator accounts, so the MSP's own consoles, the firewall, the backup consoles and the accounting software were checked too. One administrator of the accounting software has no MFA, so the answer is Partial until gap G2 is closed. |
+| Q7 | The draft answered Yes from the Microsoft 365 administrator role report alone. The question asks about all administrator accounts, so the MSP's own consoles, the firewall, the backup consoles, the file server, the office backup storage device, the registrar, the bank portal and the accounting software were checked too. One administrator of the accounting software has no MFA, and the file server and the office backup storage device use passwords only, so the answer is Partial until gaps G2 and G11 are closed. |
 | Q10 | The draft said EDR was on "all endpoints". The device list showed 20 of 22, so the answer gives the count and names the two devices. |
 | Q13 | The plotter PC was missing from the first inventory because it is not used for email. It was added after the EDR device list and the network diagram were compared. |
 | Q17 | The draft said backups were "immutable". The cloud copies are separate and protected by MFA, but the immutability setting was off in both services. The answer says exactly that. |
