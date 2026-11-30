@@ -107,7 +107,7 @@ The owner reviews these risks every October before filing season, and again afte
 
 ### 5.5 Monitoring, logging and change management
 
-- Every week the IT provider checks each mailbox for forwarding rules the firm did not set up and reviews the Microsoft 365 sign-in logs and the audit log, which the IT provider has turned on, for bulk downloads, outside sharing and unusual mailbox access, and tells the owner the same day if anything looks wrong. Security alerts that the firm's Microsoft 365 plan provides go to the owner and the IT provider.
+- Every week the IT provider checks each mailbox for forwarding rules the firm did not set up and reviews the Microsoft 365 sign-in logs and the audit log, which the IT provider has turned on, for bulk downloads, outside sharing and, where the firm's plan records it, unusual mailbox access, and tells the owner the same day if anything looks wrong. Security alerts that the firm's Microsoft 365 plan provides go to the owner and the IT provider.
 - The owner reviews the tax software's user activity report every week during filing season and the October extension period, and every month the rest of the year.
 - Any change to systems, such as new software, a new user or a firewall change, is approved by the owner and recorded in the change log before it is made.
 
