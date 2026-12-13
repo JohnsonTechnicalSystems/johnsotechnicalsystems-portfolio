@@ -4,7 +4,7 @@
 
 <!-- sop-status:start -->
 
-Current status: SOP-001 and SOP-006 are Approved. SOP-002, SOP-003, SOP-004 and SOP-005 are Drafts.
+Current status: SOP-001, SOP-003 and SOP-006 are Approved. SOP-002, SOP-004 and SOP-005 are Drafts.
 
 <!-- sop-status:end -->
 

@@ -34,6 +34,6 @@ Every procedure follows one structure: document control, purpose and scope, syst
 
 | Document | What it shows | Status |
 | --- | --- | --- |
-| [SOP-003: Network troubleshooting runbook](sops/sop-003-network-troubleshooting-runbook.md) | Real incidents in a repeatable case format, including a case where the first fix didn't work | Draft |
+| [SOP-003: Network troubleshooting runbook](sops/sop-003-network-troubleshooting-runbook.md) | Real incidents in a repeatable case format, including a case where the first fix didn't work | Approved |
 | [SOP-002: Local LLM inference stack](sops/sop-002-local-llm-inference-stack.md) | An operations guide with health checks, backup and rollback | Draft |
 | [SOP-004: Cat6 cable termination and testing](sops/sop-004-cat6-termination-and-testing.md) | A field procedure turned into numbered steps and a checklist | Draft |
