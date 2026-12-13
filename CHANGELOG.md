@@ -5,7 +5,7 @@ All documents remain Drafts until their status field says otherwise.
 ## 2026-12-13: Approve SOP-003 Network Troubleshooting Runbook
 
 - SOP-003 is now version 1.0, Approved, after the owner confirmed all three cases.
-- Case 2 is corrected: the network profile theory was rejected rather than partly true, since a firewall block causes a timeout, not a hang at "Securing connection". TCP-only transport was the fix.
+- Case 2 is corrected: the network profile theory was rejected rather than partly true, since a TCP 3389 firewall block causes a timeout, not a hang at "Securing connection". TCP-only transport was the fix.
 - The method's control mapping now uses NIST SP 800-53 MA-1 where it said "No direct equivalent", and Section 4 adds a check of which addresses may reach the RDP port.
 - Case 3 records keeping the VPN off by default in place of a pending split tunneling test.
 
